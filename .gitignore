@@ -1,0 +1,21 @@
+# Maven build
+/target/
+*.log
+
+# Eclipse/STS
+.classpath
+.project
+.settings/
+.springBeans
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Don’t upload secrets
+application.properties
+application.yml
+
